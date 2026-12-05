@@ -1,0 +1,20 @@
+# Python virtual environments & cache
+venv_eCommerce/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Airflow logs & local runtime artifacts
+logs/
+airflow/logs/
+*.log
+*.pid
+
+# Docker / local data / secrets if any
+.env
+*.sqlite3
+
+# My files
+jar_files/
